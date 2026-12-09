@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+mo/model.safetensors
+model/adapter_model.safetensors
+model/training_args.bin
